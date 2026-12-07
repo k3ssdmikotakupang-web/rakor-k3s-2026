@@ -1,6 +1,6 @@
 // js/supabase.js
-const DEFAULT_SB_URL = "https://etjdsxqodvfozjkshzxp.supabase.co";
-const DEFAULT_SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV0amRzeHFvZHZmb3pqa3NoenhwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQzODcyMTUsImV4cCI6MjEwOTk2MzIxNX0.w2Jn2UnCtJhlvBg0cAkvjJ7qTjDhryDcEn5X0tqEjjA";
+const DEFAULT_SB_URL = "https://nsdyizwstyxxshbfgybk.supabase.co";
+const DEFAULT_SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5zZHlpendzdHl4eHNoYmZneWJrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2MTA5NjAsImV4cCI6MjExMjE4Njk2MH0.crxLRx3tWuUDLMU2cNYx-tvvtiYbhBhxkw__uOtPhr0";
 
 export const sb = window.supabase.createClient(DEFAULT_SB_URL, DEFAULT_SB_KEY);
 
